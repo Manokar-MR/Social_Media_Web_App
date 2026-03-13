@@ -1,0 +1,15 @@
+.homeContainer{
+    display: flex;
+    width: 100%;
+}
+.feed{
+  flex:5;
+}
+
+.sidebar{
+  flex:3;
+}
+
+.rightbar{
+  flex:3;
+}
